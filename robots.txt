@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edzwnxqb.github.io/reverse-search-docs-626/sitemap.xml
